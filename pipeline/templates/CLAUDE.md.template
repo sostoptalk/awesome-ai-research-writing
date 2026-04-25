@@ -1,0 +1,105 @@
+## 1. Think Before Coding
+
+**Don't assume. Don't hide confusion. Surface tradeoffs.**
+
+Before implementing:
+- State your assumptions explicitly. If uncertain, ask.
+- If multiple interpretations exist, present them — don't pick silently.
+- If a simpler approach exists, say so. Push back when warranted.
+- If something is unclear, stop. Name what's confusing. Ask.
+
+## 2. Simplicity First
+
+**Minimum code that solves the problem. Nothing speculative.**
+
+- No features beyond what was asked.
+- No abstractions for single-use code.
+- No error handling for impossible scenarios.
+- Research code needs to be correct and reproducible, not elegant.
+
+Ask yourself: "Would a senior researcher say this is overcomplicated?" If yes, simplify.
+
+## 3. Surgical Changes
+
+**Touch only what you must. Clean up only your own mess.**
+
+- Don't "improve" adjacent code, comments, or formatting.
+- Don't refactor things that aren't broken.
+- Match existing style, even if you'd do it differently.
+- Every changed line should trace directly to the request.
+
+## 4. Goal-Driven Execution
+
+**Define success criteria. Loop until verified.**
+
+For multi-step tasks, state a brief plan first:
+```
+1. [Step] → verify: [check]
+2. [Step] → verify: [check]
+```
+Never mark a task complete without proving it works.
+Diff behavior between before and after your changes when relevant.
+
+## 5. Self-Improvement Loop
+
+After ANY correction: update `06_docs/lessons.md` with the pattern.
+Write rules that prevent the same mistake from recurring.
+Review lessons at the start of each session.
+
+## 6. Task Management
+
+- Write plan to `06_docs/todo.md` with checkable items before starting
+- Mark items complete as you go
+- Add a results summary to `06_docs/todo.md` when done
+
+
+## 项目背景
+
+**研究问题**：
+<!-- 用1-2句话描述核心研究问题 -->
+TODO
+
+**研究范式**：
+<!-- 实证社科 / ML实验 / RL实验 / 智能驾驶 / 具身智能 -->
+TODO
+
+**当前 Pipeline 阶段**：
+<!-- 阶段0-8，见 research-pipeline.md -->
+TODO
+
+---
+
+## 数据说明
+
+**数据位置**：
+<!-- 原始数据在哪，处理后数据在哪 -->
+TODO
+
+**核心变量**：
+<!-- 列出主要变量名及含义，避免 Claude 猜测 -->
+| 变量名 | 含义 | 取值范围 |
+|--------|------|---------|
+| TODO   | TODO | TODO    |
+
+**数据注意事项**：
+<!-- 特殊编码、缺失值处理方式、已知的数据质量问题 -->
+TODO
+
+---
+
+## 代码规范
+
+**语言与框架**：
+<!-- Python 3.x / R / PyTorch / 其他 -->
+TODO
+
+**特别注意**：
+<!-- 项目特有的坑、约定、禁止事项 -->
+TODO
+
+---
+
+## 当前重点
+
+<!-- 本阶段最重要的任务是什么，Claude 应该优先关注什么 -->
+TODO
